@@ -133,5 +133,5 @@ Professional quality, 24 bit, 192kHz audio breakout board for Teensy 3.x, Raspbe
 
 <img src="https://cdn.hackaday.io/images/127061432224719414.jpg" height="250">
 
-* project page: [hackaday.io](https://hackaday.io/project/5912-teensy-super-audio-board)
+* project page: [github.com](https://github.com/whollender/SuperAudioBoard)
 ***
