@@ -77,6 +77,7 @@ This is a breakout board for the top pins for a Teensy 3.5 or 3.6 with an Arduin
 <img src="https://file.pcbway.com/project/16/11/18/032520744.jpg" height="200">
 
 * project page: [pjrc.com/forum](https://forum.pjrc.com/threads/36244-Teensy-3-5-3-6-Breakout-board-to-test-things-with?p=123080&viewfull=1#post123080)
+* sourcefiles (kicad/gerber): https://github.com/mjs513/Teensy-3.5-Mega-Design-FIles
 * buy: n/a
 ***
 ### Teensy 3.5 Mega Breakout Board
